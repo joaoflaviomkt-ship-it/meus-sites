@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Belas Artes lanchonete e restaurante">
+  <defs>
+    <linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7a4e0e"/>
+      <stop offset=".18" stop-color="#f9dc8a"/>
+      <stop offset=".36" stop-color="#b98321"/>
+      <stop offset=".55" stop-color="#fff3c4"/>
+      <stop offset=".75" stop-color="#c08a26"/>
+      <stop offset="1" stop-color="#6e440c"/>
+    </linearGradient>
+    <linearGradient id="ouroTxt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff1c2"/>
+      <stop offset=".5" stop-color="#e9b84f"/>
+      <stop offset="1" stop-color="#a8721a"/>
+    </linearGradient>
+    <radialGradient id="fundo" cx=".5" cy=".42" r=".62">
+      <stop offset="0" stop-color="#3a2210"/>
+      <stop offset=".65" stop-color="#1b0f05"/>
+      <stop offset="1" stop-color="#0d0702"/>
+    </radialGradient>
+    <radialGradient id="paoTopo" cx=".38" cy=".25" r=".85">
+      <stop offset="0" stop-color="#ffd58a"/>
+      <stop offset=".35" stop-color="#e99a3a"/>
+      <stop offset=".75" stop-color="#b9611a"/>
+      <stop offset="1" stop-color="#7d3a0e"/>
+    </radialGradient>
+    <linearGradient id="paoBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2b764"/>
+      <stop offset=".5" stop-color="#d1802c"/>
+      <stop offset="1" stop-color="#8a4512"/>
+    </linearGradient>
+    <linearGradient id="carne" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6b3416"/>
+      <stop offset=".45" stop-color="#4a210c"/>
+      <stop offset="1" stop-color="#241005"/>
+    </linearGradient>
+    <linearGradient id="queijo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe07a"/>
+      <stop offset="1" stop-color="#f0a514"/>
+    </linearGradient>
+    <linearGradient id="alface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9bd35a"/>
+      <stop offset="1" stop-color="#3f8a22"/>
+    </linearGradient>
+    <linearGradient id="tomate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff6a4a"/>
+      <stop offset="1" stop-color="#b8220f"/>
+    </linearGradient>
+    <radialGradient id="gergelim" cx=".35" cy=".3" r=".8">
+      <stop offset="0" stop-color="#fffaf0"/>
+      <stop offset="1" stop-color="#e6cfa3"/>
+    </radialGradient>
+    <radialGradient id="sombra" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#000" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <path id="arcoTopo" d="M 58 200 A 142 142 0 0 1 342 200"/>
+    <path id="arcoBase" d="M 46 200 A 154 154 0 0 0 354 200"/>
+  </defs>
+
+  <!-- Aro dourado -->
+  <circle cx="200" cy="200" r="196" fill="url(#ouro)"/>
+  <circle cx="200" cy="200" r="186" fill="url(#fundo)"/>
+  <circle cx="200" cy="200" r="180" fill="none" stroke="url(#ouro)" stroke-width="1.5"/>
+  <circle cx="200" cy="200" r="128" fill="none" stroke="url(#ouro)" stroke-width="2.5"/>
+  <circle cx="200" cy="200" r="122" fill="none" stroke="url(#ouro)" stroke-width=".8" opacity=".7"/>
+
+  <!-- Textos em arco -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-weight="700" fill="url(#ouroTxt)">
+    <text font-size="30" letter-spacing="7" text-anchor="middle">
+      <textPath xlink:href="#arcoTopo" href="#arcoTopo" startOffset="50%">BELAS ARTES</textPath>
+    </text>
+    <text font-size="17" letter-spacing="4" text-anchor="middle">
+      <textPath xlink:href="#arcoBase" href="#arcoBase" startOffset="50%">LANCHONETE &amp; RESTAURANTE</textPath>
+    </text>
+  </g>
+
+  <!-- Estrelas separadoras -->
+  <g fill="url(#ouroTxt)">
+    <path d="M34 200 l4 -9 4 9 -4 9z" transform="translate(-4 0)"/>
+    <path d="M366 200 l4 -9 4 9 -4 9z" transform="translate(-8 0)"/>
+  </g>
+
+  <!-- Sombra do lanche -->
+  <ellipse cx="200" cy="276" rx="88" ry="10" fill="url(#sombra)"/>
+
+  <!-- Pão de baixo -->
+  <path d="M122 246 H278 Q282 246 280 254 Q274 276 250 278 H150 Q126 276 120 254 Q118 246 122 246 Z" fill="url(#paoBase)"/>
+  <path d="M132 250 H268" stroke="#ffe0a8" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+
+  <!-- Carne -->
+  <path d="M114 222 Q114 212 126 211 H274 Q286 212 286 222 V236 Q286 248 272 248 H128 Q114 248 114 236 Z" fill="url(#carne)"/>
+  <g stroke="#2a1205" stroke-width="2" stroke-linecap="round" opacity=".7">
+    <path d="M136 230 l6 -3 6 3 6 -3"/><path d="M180 236 l6 -3 6 3 6 -3"/><path d="M226 228 l6 -3 6 3 6 -3"/><path d="M252 238 l6 -3 6 3"/>
+  </g>
+  <path d="M128 215 H272" stroke="#9a5a2c" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+
+  <!-- Queijo derretido -->
+  <path d="M110 206 H290 L282 216 Q276 222 270 216 L262 210 Q256 232 248 212 L230 212 Q224 222 216 212 L190 212 Q184 238 176 212 L152 212 Q144 224 138 212 L126 214 Q118 222 112 214 Z" fill="url(#queijo)"/>
+
+  <!-- Tomate -->
+  <path d="M120 198 Q120 192 128 192 H272 Q280 192 280 198 Q280 206 272 206 H128 Q120 206 120 198 Z" fill="url(#tomate)"/>
+  <path d="M134 195 H186 M214 195 H262" stroke="#ffb3a0" stroke-width="1.5" stroke-linecap="round" opacity=".6"/>
+
+  <!-- Alface -->
+  <path d="M104 190 Q112 180 122 188 Q132 178 144 188 Q156 178 168 188 Q180 178 192 188 Q204 178 216 188 Q228 178 240 188 Q252 178 264 188 Q276 178 286 186 Q296 184 296 192 Q288 200 278 194 Q266 202 254 194 Q242 202 230 194 Q218 202 206 194 Q194 202 182 194 Q170 202 158 194 Q146 202 134 194 Q122 202 112 196 Q102 198 104 190 Z" fill="url(#alface)"/>
+
+  <!-- Pão de cima -->
+  <path d="M112 184 Q110 116 200 110 Q290 116 288 184 Q288 190 280 190 H120 Q112 190 112 184 Z" fill="url(#paoTopo)"/>
+  <path d="M138 146 Q150 124 188 120" stroke="#fff2d0" stroke-width="7" stroke-linecap="round" fill="none" opacity=".45"/>
+  <g fill="url(#gergelim)">
+    <ellipse cx="160" cy="140" rx="5" ry="2.6" transform="rotate(-28 160 140)"/>
+    <ellipse cx="186" cy="130" rx="5" ry="2.6" transform="rotate(-12 186 130)"/>
+    <ellipse cx="214" cy="130" rx="5" ry="2.6" transform="rotate(12 214 130)"/>
+    <ellipse cx="240" cy="140" rx="5" ry="2.6" transform="rotate(28 240 140)"/>
+    <ellipse cx="148" cy="162" rx="5" ry="2.6" transform="rotate(-35 148 162)"/>
+    <ellipse cx="174" cy="154" rx="5" ry="2.6" transform="rotate(-15 174 154)"/>
+    <ellipse cx="200" cy="148" rx="5" ry="2.6"/>
+    <ellipse cx="226" cy="154" rx="5" ry="2.6" transform="rotate(15 226 154)"/>
+    <ellipse cx="252" cy="162" rx="5" ry="2.6" transform="rotate(35 252 162)"/>
+    <ellipse cx="190" cy="170" rx="5" ry="2.6" transform="rotate(-5 190 170)"/>
+    <ellipse cx="216" cy="172" rx="5" ry="2.6" transform="rotate(8 216 172)"/>
+    <ellipse cx="166" cy="176" rx="5" ry="2.6" transform="rotate(-20 166 176)"/>
+    <ellipse cx="240" cy="178" rx="5" ry="2.6" transform="rotate(20 240 178)"/>
+  </g>
+
+  <!-- Ramos / brilhos -->
+  <g fill="url(#ouroTxt)">
+    <path d="M200 300 l4 9 9 3 -9 3 -4 9 -4 -9 -9 -3 9 -3z"/>
+    <path d="M170 312 l2 4 4 2 -4 2 -2 4 -2 -4 -4 -2 4 -2z" opacity=".8"/>
+    <path d="M230 312 l2 4 4 2 -4 2 -2 4 -2 -4 -4 -2 4 -2z" opacity=".8"/>
+  </g>
+</svg>
