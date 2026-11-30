@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Top's Sorvetes &amp; Lanches">
+  <defs>
+    <linearGradient id="bola" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00E5FF"/>
+      <stop offset=".55" stop-color="#7B2FF7"/>
+      <stop offset="1" stop-color="#FF4FB8"/>
+    </linearGradient>
+    <linearGradient id="borda" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00E5FF" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#7B2FF7" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="casca" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#B9C2FF"/>
+    </linearGradient>
+  </defs>
+  <!-- fundo -->
+  <rect x="4" y="4" width="192" height="192" rx="56" fill="#0B0D24"/>
+  <rect x="5.5" y="5.5" width="189" height="189" rx="54.5" fill="none" stroke="url(#borda)" stroke-width="3"/>
+  <!-- casquinha minimalista (separada por espaço negativo) -->
+  <path d="M62 116 H138 L104 170 Q100 176 96 170 Z" fill="url(#casca)"/>
+  <path d="M62 116 H90 L100 132 Z" fill="#0B0D24" opacity=".12"/>
+  <!-- bola: meia-lua geométrica com gotas -->
+  <path d="M54 102 A46 46 0 0 1 146 102 V108 H54 Z" fill="url(#bola)"/>
+  <rect x="70" y="100" width="13" height="30" rx="6.5" fill="#7B2FF7" stroke="#0B0D24" stroke-width="3"/>
+  <rect x="114" y="100" width="13" height="22" rx="6.5" fill="#C04BD8" stroke="#0B0D24" stroke-width="3"/>
+  <path d="M54 102 A46 46 0 0 1 146 102 V108 H54 Z" fill="url(#bola)"/>
+  <!-- brilho futurista -->
+  <path d="M152 44 Q154 54 164 56 Q154 58 152 68 Q150 58 140 56 Q150 54 152 44 Z" fill="#00E5FF"/>
+  <circle cx="80" cy="72" r="6" fill="#FFFFFF" opacity=".55"/>
+</svg>
