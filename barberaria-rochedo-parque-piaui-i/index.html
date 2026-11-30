@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barberaria Rochedo | Parque Piauí I, Timon</title>
+<meta name="description" content="Firme como rocha no corte, caprichada nos detalhes. Barbearia no Parque Piauí I, em Timon.">
+<meta property="og:title" content="Barberaria Rochedo">
+<meta property="og:description" content="Firme como rocha no corte, caprichada nos detalhes.">
+<meta name="theme-color" content="#0B0B0D">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0B0B0D;--bg2:#131316;--card:#17171B;--borda:#26262C;--txt:#F5F3EF;--suave:#A3A1A8;--fraco:#6E6C74;
+  --acento:#FF8A4C;--acento2:#F0603A;--grad:linear-gradient(135deg,#FFB36B,#F0603A);
+  --zap:#25D366;
+  --tit:'Space Grotesk',system-ui,sans-serif;--corpo:'Inter',system-ui,sans-serif;
+  --raio:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font:400 1rem/1.65 var(--corpo);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1160px,90%);margin:0 auto}
+.tag{display:inline-flex;align-items:center;gap:8px;font:500 .78rem/1 var(--corpo);letter-spacing:.12em;text-transform:uppercase;color:var(--suave);padding:9px 14px;border:1px solid var(--borda);border-radius:99px;background:rgba(255,255,255,.02)}
+.tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--acento);box-shadow:0 0 10px var(--acento)}
+h2{font:700 clamp(2.2rem,5vw,3.6rem)/1.02 var(--tit);letter-spacing:-.035em;margin-top:18px}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* prévia */
+.previa{background:#1C1C21;color:var(--suave);font:500 .86rem/1.4 var(--corpo);text-align:center;padding:9px 14px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;border-bottom:1px solid var(--borda)}
+.previa a{color:var(--txt);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+/* topo */
+header{position:sticky;top:0;z-index:50;padding:14px 0}
+.barra{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 10px 10px 16px;border:1px solid var(--borda);border-radius:99px;background:rgba(15,15,18,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.marca{display:flex;align-items:center;gap:10px}
+.marca img{width:36px;height:36px}
+.marca b{font:700 1.15rem/1 var(--tit);letter-spacing:-.02em}
+nav{display:flex;gap:6px}
+nav a{font:500 .92rem/1 var(--corpo);color:var(--suave);padding:11px 16px;border-radius:99px;transition:color .2s,background .2s}
+nav a:hover{color:var(--txt);background:rgba(255,255,255,.06)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 .95rem/1 var(--corpo);padding:16px 24px;border-radius:99px;transition:transform .2s,background .2s,box-shadow .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-luz{background:var(--txt);color:var(--bg)}
+.btn-luz:hover{box-shadow:0 10px 30px rgba(255,255,255,.12)}
+.btn-contorno{border:1px solid var(--borda);color:var(--txt);background:rgba(255,255,255,.03)}
+.btn-contorno:hover{background:rgba(255,255,255,.07)}
+.btn-pq{padding:12px 18px;font-size:.88rem}
+.btn svg{width:18px;height:18px}
+
+/* hero */
+.hero{position:relative;padding:70px 0 90px;overflow:hidden}
+.hero::before{content:"";position:absolute;width:780px;height:780px;right:-220px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(240,96,58,.30),rgba(240,96,58,0) 65%);filter:blur(10px);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;
+  -webkit-mask-image:radial-gradient(ellipse at 70% 20%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 70% 20%,#000 10%,transparent 70%)}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .9fr;gap:56px;align-items:center}
+h1{font:700 clamp(3.4rem,9vw,7.4rem)/.92 var(--tit);letter-spacing:-.055em;margin:26px 0 24px}
+h1 span{display:block}
+.lead{font-size:clamp(1.08rem,1.6vw,1.25rem);color:var(--suave);max-width:30em}
+.acoes{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.painel{position:relative;border:1px solid var(--borda);border-radius:30px;padding:28px;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.01));backdrop-filter:blur(8px)}
+.painel-logo{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px}
+.painel-logo img{width:76px;height:76px;filter:drop-shadow(0 12px 28px rgba(240,96,58,.35))}
+.aberto{font:500 .8rem/1 var(--corpo);color:var(--suave);padding:8px 12px;border-radius:99px;background:rgba(255,255,255,.05)}
+.linha-p{display:flex;justify-content:space-between;align-items:baseline;padding:16px 0;border-top:1px solid var(--borda)}
+.linha-p span{color:var(--suave)}
+.linha-p b{font:600 1.35rem/1 var(--tit);letter-spacing:-.02em}
+.painel small{display:block;margin-top:14px;color:var(--fraco);font-size:.8rem}
+
+/* faixa */
+.faixa{border-top:1px solid var(--borda);border-bottom:1px solid var(--borda);overflow:hidden;padding:22px 0;background:var(--bg2)}
+.faixa-trilho{display:flex;width:max-content;animation:rola 32s linear infinite}
+.faixa-trilho span{font:600 clamp(1.3rem,2.6vw,1.9rem)/1 var(--tit);letter-spacing:-.02em;padding:0 28px;display:flex;align-items:center;gap:56px;color:var(--suave)}
+.faixa-trilho span::after{content:"✦";color:var(--acento);font-size:.8em}
+@keyframes rola{to{transform:translateX(-50%)}}
+
+/* serviços */
+.servicos{padding:120px 0}
+.cab{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:52px}
+.cab p{max-width:24em;color:var(--suave)}
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cartao{position:relative;background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);padding:28px;display:flex;flex-direction:column;min-height:210px;transition:border-color .25s,transform .25s}
+.cartao:hover{border-color:#3A3A42;transform:translateY(-3px)}
+.cartao .cat{font:500 .75rem/1 var(--corpo);letter-spacing:.12em;text-transform:uppercase;color:var(--fraco)}
+.cartao h3{font:600 1.5rem/1.15 var(--tit);letter-spacing:-.025em;margin:14px 0 6px}
+.cartao p{color:var(--suave);font-size:.95rem}
+.cartao .preco{margin-top:auto;padding-top:22px;display:flex;justify-content:space-between;align-items:flex-end}
+.cartao .preco b{font:700 2rem/1 var(--tit);letter-spacing:-.04em}
+.cartao .preco a{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--borda);transition:background .2s,border-color .2s}
+.cartao .preco a:hover{background:var(--txt);color:var(--bg);border-color:var(--txt)}
+.cartao.destaque{grid-column:span 2;background:radial-gradient(120% 140% at 100% 0%,rgba(240,96,58,.28),rgba(23,23,27,0) 55%),var(--card);border-color:#3A2A24}
+.cartao.destaque{grid-row:span 2}
+.cartao.destaque h3{font-size:2.2rem}
+.selo-combo{position:absolute;top:24px;right:24px;font:600 .75rem/1 var(--corpo);padding:8px 12px;border-radius:99px;background:var(--grad);color:#1A0E08}
+.nota{margin-top:22px;color:var(--fraco);font-size:.88rem}
+
+/* sobre */
+.sobre{padding:0 0 120px}
+.sobre-caixa{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center;background:var(--bg2);border:1px solid var(--borda);border-radius:32px;padding:64px}
+.sobre-txt p{color:var(--suave);font-size:1.1rem;margin-bottom:1em}
+.sobre-txt p:first-child{color:var(--txt)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chips li{list-style:none;font:500 .88rem/1 var(--corpo);padding:11px 16px;border-radius:99px;border:1px solid var(--borda);background:rgba(255,255,255,.02)}
+
+/* passos */
+.passos{padding:0 0 120px}
+.passos-grade{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
+.passo{background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);padding:30px}
+.passo i{font:700 .9rem/1 var(--tit);font-style:normal;display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;background:rgba(255,138,76,.12);color:var(--acento)}
+.passo h3{font:600 1.35rem/1.2 var(--tit);letter-spacing:-.02em;margin:22px 0 8px}
+.passo p{color:var(--suave)}
+
+/* faq + local */
+.local{padding:0 0 120px}
+.local-grade{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:48px}
+.endereco-card{background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);padding:32px;display:flex;flex-direction:column}
+.endereco-card address{font:600 1.7rem/1.25 var(--tit);font-style:normal;letter-spacing:-.025em;margin:18px 0 26px}
+details{border-top:1px solid var(--borda);padding:18px 0}
+details:last-of-type{border-bottom:1px solid var(--borda)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font:600 1.05rem/1.4 var(--tit)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--acento);font-size:1.3rem;line-height:1;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--suave);margin-top:10px}
+.faq{margin-top:auto;padding-top:34px}
+.mapa{width:100%;height:100%;min-height:440px;border:1px solid var(--borda);border-radius:var(--raio);filter:grayscale(1) invert(.92) contrast(.9) hue-rotate(180deg)}
+
+/* rodapé */
+footer{border-top:1px solid var(--borda);padding:70px 0 120px;overflow:hidden}
+.grande{font:700 clamp(4.5rem,18vw,15rem)/.8 var(--tit);letter-spacing:-.06em;background:linear-gradient(180deg,#2A2A30,rgba(42,42,48,0));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;margin-bottom:34px}
+.rodape{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--fraco);font-size:.9rem}
+
+/* botão do WhatsApp em forma de navalha */
+.navalha{position:fixed;right:26px;bottom:26px;z-index:90;display:flex;align-items:center;
+  filter:drop-shadow(0 14px 22px rgba(0,0,0,.55)) drop-shadow(0 6px 18px rgba(37,211,102,.3));animation:flutua 3.6s ease-in-out infinite}
+.navalha .cabo{position:relative;z-index:2;width:66px;height:30px;margin-right:-10px;border-radius:16px 5px 5px 16px;border:1px solid #3A3A42;
+  background:repeating-linear-gradient(90deg,rgba(255,255,255,.08) 0 2px,transparent 2px 6px),linear-gradient(180deg,#2E2E35,#121215)}
+.navalha .cabo::before{content:"";position:absolute;left:7px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:#3A3A42;box-shadow:inset 0 1px 1px rgba(0,0,0,.6)}
+.navalha .cabo::after{content:"";position:absolute;right:-3px;top:50%;width:15px;height:15px;margin-top:-7.5px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#FFE2B0,#E89A4C 55%,#9A5420);box-shadow:0 0 0 2px #121215}
+.navalha .lamina{position:relative;height:58px;padding:0 30px 6px 24px;display:flex;align-items:center;gap:9px;overflow:hidden;
+  background:linear-gradient(180deg,#43E585,#1FB457);color:#05290F;font:700 1rem/1 var(--tit);letter-spacing:-.01em;
+  border-radius:6px 34px 52px 6px / 6px 26px 52px 6px;transform-origin:0 50%;transition:transform .4s cubic-bezier(.3,1.6,.5,1)}
+.navalha .lamina svg{width:22px;height:22px;flex:none}
+.navalha .lamina::before{content:"";position:absolute;left:0;right:0;bottom:0;height:7px;background:linear-gradient(90deg,#AEB7BD,#FFFFFF 55%,#C9D1D6)}
+.navalha .lamina::after{content:"";position:absolute;top:0;bottom:0;left:-60px;width:42px;transform:skewX(-20deg);
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.6),transparent);animation:brilho 4.5s ease-in-out infinite}
+.navalha:hover .lamina,.navalha.dica .lamina{transform:rotate(-7deg)}
+.navalha .balao{position:absolute;right:0;bottom:calc(100% + 16px);display:flex;align-items:center;gap:8px;background:#fff;color:#111;font:500 .82rem/1.3 var(--corpo);padding:9px 13px;border-radius:14px;white-space:nowrap;opacity:0;transform:translateY(6px);transition:opacity .25s,transform .25s;pointer-events:none}
+.navalha .balao svg{width:18px;height:18px;flex:none}
+.navalha .balao .l1,.navalha .balao .l2{transform-box:view-box;transform-origin:12px 12px;animation:corta .5s ease-in-out infinite alternate}
+.navalha .balao .l2{animation-name:corta2}
+.navalha:hover .balao,.navalha.dica .balao{opacity:1;transform:none}
+.navalha:hover{animation-play-state:paused}
+@keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes brilho{0%,55%{left:-60px}100%{left:115%}}
+@keyframes corta{to{transform:rotate(14deg)}}
+@keyframes corta2{to{transform:rotate(-14deg)}}
+
+/* entrada suave */
+.surge{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.surge.ok{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .hero .wrap,.sobre-caixa,.local-grade{grid-template-columns:1fr}
+  .sobre-caixa{padding:40px;gap:32px}
+  .bento{grid-template-columns:1fr 1fr}
+  .cartao.destaque{grid-row:auto}
+  .cartao.largo{grid-column:span 2}
+}
+@media (max-width:720px){
+  nav{display:none}
+  .hero{padding:40px 0 70px}
+  .bento,.passos-grade{grid-template-columns:1fr}
+  .cartao.destaque,.cartao.largo{grid-column:auto}
+  .servicos{padding:80px 0}
+  .sobre,.passos,.local{padding-bottom:80px}
+  .sobre-caixa{padding:28px;border-radius:24px}
+  .mapa{min-height:320px}
+  .navalha{right:14px;bottom:16px;transform-origin:right bottom;scale:.86}
+}
+@media (prefers-reduced-motion:reduce){.faixa-trilho,.navalha,.navalha .lamina::after,.navalha .balao .l1,.navalha .balao .l2{animation:none}.surge{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div class="previa">Esta é uma prévia criada para Barberaria Rochedo. Gostou? Ative seu site agora.
+  <a href="https://wa.me/5588996597264?text=Ol%C3%A1!%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20Barberaria%20Rochedo%20e%20quero%20ativar." target="_blank" rel="noopener">Quero ativar</a>
+</div>
+
+<header>
+  <div class="wrap barra">
+    <a class="marca" href="#inicio"><img src="img/logo.svg" alt="Barberaria Rochedo"><b>Rochedo</b></a>
+    <nav>
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#local">Localização</a>
+    </nav>
+    <a class="btn btn-luz btn-pq" data-whats href="#">Agendar</a>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <span class="tag">Barbearia · Parque Piauí I · Timon</span>
+      <h1><span>Barberaria</span><span class="grad">Rochedo.</span></h1>
+      <p class="lead">Firme como rocha no corte, caprichada nos detalhes.</p>
+      <div class="acoes">
+        <a class="btn btn-luz" data-whats href="#">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>
+          Chamar no WhatsApp
+        </a>
+        <a class="btn btn-contorno" href="#servicos">Ver serviços</a>
+      </div>
+    </div>
+    <aside class="painel surge" aria-label="Destaques">
+      <div class="painel-logo"><img src="img/logo.svg" alt=""><span class="aberto">Beco 05, 83</span></div>
+      <div class="linha-p"><span>Corte</span><b>R$ 25</b></div>
+      <div class="linha-p"><span>Barba</span><b>R$ 20</b></div>
+      <div class="linha-p"><span>Corte + Barba</span><b class="grad">R$ 40</b></div>
+      <small>Confirme os valores do dia ao marcar.</small>
+    </aside>
+  </div>
+</section>
+
+<div class="faixa" aria-hidden="true">
+  <div class="faixa-trilho">
+    <span>Corte</span><span>Degradê</span><span>Barba</span><span>Navalha</span><span>Pigmentação</span><span>Sobrancelha</span><span>Pezinho</span>
+    <span>Corte</span><span>Degradê</span><span>Barba</span><span>Navalha</span><span>Pigmentação</span><span>Sobrancelha</span><span>Pezinho</span>
+  </div>
+</div>
+
+<section class="servicos" id="servicos">
+  <div class="wrap">
+    <div class="cab surge">
+      <div><span class="tag">Serviços</span><h2>Escolha o seu <span class="grad">estilo.</span></h2></div>
+      <p>Cabelo, barba e acabamento na tesoura, na máquina e na navalha.</p>
+    </div>
+    <div class="bento">
+      <article class="cartao destaque surge">
+        <span class="selo-combo">Combo</span>
+        <span class="cat">Combos</span>
+        <h3>Corte + Barba</h3>
+        <p>O combo completo.</p>
+        <div class="preco"><b>R$ 40</b><a data-whats href="#" aria-label="Agendar Corte + Barba">→</a></div>
+      </article>
+      <article class="cartao surge">
+        <span class="cat">Cabelo</span><h3>Corte</h3><p>Máquina, tesoura ou degradê.</p>
+        <div class="preco"><b>R$ 25</b><a data-whats href="#" aria-label="Agendar Corte">→</a></div>
+      </article>
+      <article class="cartao surge">
+        <span class="cat">Barba</span><h3>Barba</h3><p>Toalha quente e navalha.</p>
+        <div class="preco"><b>R$ 20</b><a data-whats href="#" aria-label="Agendar Barba">→</a></div>
+      </article>
+      <article class="cartao surge">
+        <span class="cat">Cabelo</span><h3>Pigmentação</h3><p>Realce de cabelo e barba.</p>
+        <div class="preco"><b>R$ 30</b><a data-whats href="#" aria-label="Agendar Pigmentação">→</a></div>
+      </article>
+      <article class="cartao surge">
+        <span class="cat">Cabelo</span><h3>Pezinho / acabamento</h3><p>Contorno na navalha.</p>
+        <div class="preco"><b>R$ 10</b><a data-whats href="#" aria-label="Agendar Pezinho">→</a></div>
+      </article>
+      <article class="cartao largo surge">
+        <span class="cat">Barba</span><h3>Sobrancelha</h3><p>Acabamento na navalha.</p>
+        <div class="preco"><b>R$ 10</b><a data-whats href="#" aria-label="Agendar Sobrancelha">→</a></div>
+      </article>
+    </div>
+    <p class="nota">Valores podem mudar. Confirme na hora de marcar.</p>
+  </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div class="wrap">
+    <div class="sobre-caixa surge">
+      <div><span class="tag">Sobre</span><h2>Barbearia de bairro, <span class="grad">no capricho.</span></h2></div>
+      <div class="sobre-txt">
+        <p>A Barberaria Rochedo é a barbearia do Parque Piauí I, em Timon, feita para quem gosta de sair com o visual alinhado.</p>
+        <p>Corte, barba e acabamento no capricho, com atendimento de perto. Chame no WhatsApp e garanta o seu horário.</p>
+        <ul class="chips"><li>Degradê</li><li>Navalha</li><li>Toalha quente</li><li>Pigmentação</li><li>Sobrancelha</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="passos" aria-label="Como funciona">
+  <div class="wrap">
+    <div class="surge"><span class="tag">Como funciona</span><h2>Três passos e <span class="grad">pronto.</span></h2></div>
+    <div class="passos-grade">
+      <div class="passo surge"><i>01</i><h3>Chame no WhatsApp</h3><p>Mande uma mensagem dizendo o serviço que você quer.</p></div>
+      <div class="passo surge"><i>02</i><h3>Escolha o horário</h3><p>A gente combina o melhor dia e hora para você.</p></div>
+      <div class="passo surge"><i>03</i><h3>Venha cortar</h3><p>É só chegar no Beco 05, 83, Parque Piauí I.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="local" id="local">
+  <div class="wrap">
+    <div class="surge"><span class="tag">Localização</span><h2>Onde <span class="grad">estamos.</span></h2></div>
+    <div class="local-grade">
+      <div class="endereco-card surge">
+        <span class="cat" style="font:500 .75rem/1 var(--corpo);letter-spacing:.12em;text-transform:uppercase;color:var(--fraco)">Endereço</span>
+        <address>Beco 05, 83<br>Parque Piauí I, Timon</address>
+        <div class="acoes" style="margin-top:0">
+          <a class="btn btn-luz" href="https://www.google.com/maps/search/?api=1&query=Beco%2005%2C%2083%2C%20Parque%20Piau%C3%AD%20I%2C%20Timon" target="_blank" rel="noopener">Abrir no mapa</a>
+          <a class="btn btn-contorno" data-whats href="#">WhatsApp</a>
+        </div>
+        <div class="faq">
+          <details><summary>Precisa agendar?</summary><p>O ideal é chamar no WhatsApp antes para garantir o seu horário.</p></details>
+          <details><summary>Os valores do site estão atualizados?</summary><p>Chame no WhatsApp para confirmar os valores do dia.</p></details>
+          <details><summary>Onde fica a barbearia?</summary><p>Beco 05, 83, no Parque Piauí I, em Timon.</p></details>
+        </div>
+      </div>
+      <iframe class="mapa surge" title="Mapa da Barberaria Rochedo" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Beco%2005%2C%2083%2C%20Parque%20Piau%C3%AD%20I%2C%20Timon&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="grande" aria-hidden="true">Rochedo</div>
+    <div class="rodape">
+      <span>© 2026 Barberaria Rochedo · Beco 05, 83, Parque Piauí I, Timon</span>
+      <span>Site feito por João Flavio</span>
+    </div>
+  </div>
+</footer>
+
+<a class="navalha" data-whats href="#" aria-label="Agendar pelo WhatsApp">
+  <span class="balao">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+      <g class="l1"><circle cx="5.5" cy="18.5" r="3"/><path d="M7.8 16.6 21 5"/></g>
+      <g class="l2"><circle cx="5.5" cy="5.5" r="3"/><path d="M7.8 7.4 21 19"/></g>
+    </svg>
+    Agende seu corte pelo WhatsApp
+  </span>
+  <span class="cabo" aria-hidden="true"></span>
+  <span class="lamina">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>
+    WhatsApp
+  </span>
+</a>
+
+<script>
+(function(){
+  /* Coloque aqui o WhatsApp da barbearia com DDD, só números (ex.: "86999990000"). */
+  var WHATSAPP = "";
+  var msg = encodeURIComponent("Olá! Vim pelo site e quero agendar um horário na Barberaria Rochedo.");
+  var mapa = "https://www.google.com/maps/search/?api=1&query=Beco%2005%2C%2083%2C%20Parque%20Piau%C3%AD%20I%2C%20Timon";
+  var link = WHATSAPP ? "https://wa.me/55" + WHATSAPP.replace(/\D/g, "") + "?text=" + msg : mapa;
+  document.querySelectorAll("[data-whats]").forEach(function(a){ a.href = link; a.target = "_blank"; a.rel = "noopener"; });
+
+  var navalha = document.querySelector(".navalha");
+  setTimeout(function(){ navalha.classList.add("dica"); setTimeout(function(){ navalha.classList.remove("dica"); }, 4000); }, 2500);
+
+  var els = document.querySelectorAll(".surge");
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) { els.forEach(function(e){ e.classList.add("ok"); }); return; }
+  var io = new IntersectionObserver(function(ents){ ents.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add("ok"); io.unobserve(e.target); } }); }, { threshold: .12 });
+  els.forEach(function(e, i){ e.style.transitionDelay = (i % 3) * 80 + "ms"; io.observe(e); });
+})();
+</script>
+</body>
+</html>
