@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Lojas Imperial">
+  <defs>
+    <linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7E3A1"/>
+      <stop offset=".45" stop-color="#D4A93C"/>
+      <stop offset="1" stop-color="#9C7420"/>
+    </linearGradient>
+    <radialGradient id="fundo" cx=".35" cy=".3" r=".9">
+      <stop offset="0" stop-color="#3B1858"/>
+      <stop offset=".6" stop-color="#1E0B33"/>
+      <stop offset="1" stop-color="#12061F"/>
+    </radialGradient>
+  </defs>
+  <circle cx="100" cy="100" r="96" fill="url(#fundo)"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="url(#ouro)" stroke-width="2.5"/>
+  <circle cx="100" cy="100" r="81" fill="none" stroke="url(#ouro)" stroke-width=".8" stroke-dasharray="2 4"/>
+  <!-- coroa -->
+  <path d="M64 74 L74 46 L87 62 L100 38 L113 62 L126 46 L136 74 Z" fill="url(#ouro)"/>
+  <rect x="64" y="76" width="72" height="7" rx="2" fill="url(#ouro)"/>
+  <circle cx="74" cy="44" r="4" fill="url(#ouro)"/>
+  <circle cx="100" cy="35" r="4.5" fill="url(#ouro)"/>
+  <circle cx="126" cy="44" r="4" fill="url(#ouro)"/>
+  <!-- monograma -->
+  <text x="100" y="140" text-anchor="middle" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" fill="url(#ouro)" letter-spacing="2">LI</text>
+  <path d="M58 152 H86 M114 152 H142" stroke="url(#ouro)" stroke-width="1.5"/>
+  <path d="M100 147 l5 5 -5 5 -5 -5 Z" fill="url(#ouro)"/>
+  <text x="100" y="172" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#F7E3A1" letter-spacing="4">IMPERIAL</text>
+</svg>
