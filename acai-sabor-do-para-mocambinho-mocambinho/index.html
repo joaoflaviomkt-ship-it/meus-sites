@@ -11,12 +11,14 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script data-goatcounter="https://joaoflavio.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <style>
 :root{
-  --pri:#7B2D8E;--pri-txt:#FFFFFF;--fundo:#F7EEFA;--fundo2:#EEDDF4;
-  --texto:#1E0F24;--texto2:#5E4866;--borda:#DFC8E8;--hero-txt:#FFFFFF;
-  --ft:'Playfair Display',system-ui,sans-serif;--fc:'Inter',system-ui,sans-serif;
+  --pri:#7B2CBF;--pri-txt:#FFFFFF;--fundo:#FBF7FF;--fundo2:#FFFFFF;
+  --texto:#2B1240;--texto2:#76608A;--borda:#EADCF7;--hero-txt:#FFFFFF;
+  --ft:'Fredoka',system-ui,sans-serif;--fc:'Nunito',system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -40,7 +42,7 @@ nav.menu a:hover{color:var(--texto)}
 .btn-sm{padding:9px 16px;font-size:.9rem;border-radius:10px}
 .btn-sec{background:transparent;color:var(--hero-txt);border:1.5px solid color-mix(in srgb,var(--hero-txt) 45%,transparent)}
 .hero{position:relative;color:var(--hero-txt);padding:120px 0 110px;overflow:hidden;
-  background:linear-gradient(135deg, #1E0A26 0%, #4A1458 55%, #7B2D8E 100%)}
+  background:linear-gradient(135deg, #3c096c 0%, #7b2cbf 60%, #c77dff 100%)}
 .hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(color-mix(in srgb,var(--hero-txt) 9%,transparent) 1px,transparent 1px);background-size:22px 22px;pointer-events:none;}
 .hero .wrap{position:relative;z-index:1;max-width:820px;text-align:center}
 .selo{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;border-radius:99px;border:1px solid color-mix(in srgb,var(--hero-txt) 35%,transparent);margin-bottom:22px}
@@ -117,7 +119,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .premium header.topo{background:transparent;border-color:transparent;transition:background .3s,border-color .3s}
 .premium header.topo:not(.rolou) .marca,.premium header.topo:not(.rolou) nav.menu a{color:#FFFFFF}
 .premium header.topo.rolou{background:color-mix(in srgb,var(--fundo) 85%,transparent);border-color:var(--borda)}
-.hero-premium{position:relative;padding:150px 0 110px;margin-top:-68px;overflow:hidden;background:linear-gradient(135deg, #1E0A26 0%, #4A1458 55%, #7B2D8E 100%);color:#FFFFFF}
+.hero-premium{position:relative;padding:150px 0 110px;margin-top:-68px;overflow:hidden;background:linear-gradient(135deg, #3c096c 0%, #7b2cbf 60%, #c77dff 100%);color:#FFFFFF}
 .hero-premium::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 60% at 85% 30%,color-mix(in srgb,var(--pri) 35%,transparent),transparent 70%);pointer-events:none}
 .hero-premium::after{content:"";position:absolute;inset:0;opacity:.07;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .hp-grade{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
@@ -134,7 +136,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .hp-foto img{width:100%;height:100%;object-fit:cover;border-radius:200px 200px 26px 26px;position:relative;z-index:1;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
 .hp-moldura{position:absolute;inset:-16px -16px 16px 16px;border:2px solid var(--pri);border-radius:200px 200px 26px 26px;opacity:.7}
 .hp-monograma{position:relative;justify-self:center;width:min(420px,80vw);aspect-ratio:1;display:grid;place-items:center}
-.hp-logo{width:68%;height:auto;position:relative;z-index:2;filter:drop-shadow(0 18px 40px rgba(0,0,0,.35))}
 .hp-monograma span{font-family:var(--ft);font-size:clamp(5rem,12vw,8.5rem);font-weight:700;color:var(--pri);position:relative;z-index:2;letter-spacing:2px}
 .anel{position:absolute;border-radius:50%;border:1.5px solid color-mix(in srgb,var(--pri) 55%,transparent);animation:gira 30s linear infinite}
 .anel.a1{inset:0;border-style:dashed}
@@ -184,32 +185,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   .premium .barra-mobile{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;justify-content:center;align-items:center;gap:10px;background:#25D366;color:#fff;font-weight:700;text-decoration:none;padding:15px;border-radius:16px;box-shadow:0 12px 30px -8px rgba(0,0,0,.5)}
   .premium footer{padding-bottom:90px}
 }
-/* Cardápio colorido (ativado por tema.cardapioFundo no modelo ou cores.cardapioFundo no cliente) */
-#servicos.cardapio-cor{position:relative;overflow:hidden;background:linear-gradient(160deg, #2A0B35 0%, #4A1458 50%, #6A1F7C 100%);color:#fff;--dest:#FFC94D}
-#servicos.cardapio-cor::before,#servicos.cardapio-cor::after{content:"";position:absolute;border-radius:50%;pointer-events:none;filter:blur(10px)}
-#servicos.cardapio-cor::before{width:520px;height:520px;right:-160px;top:-180px;background:radial-gradient(circle,color-mix(in srgb,var(--dest) 30%,transparent),transparent 70%)}
-#servicos.cardapio-cor::after{width:460px;height:460px;left:-180px;bottom:-200px;background:radial-gradient(circle,rgba(255,255,255,.14),transparent 70%)}
-#servicos.cardapio-cor .wrap{position:relative;z-index:1}
-#servicos.cardapio-cor .titulo-sec small{color:var(--dest)}
-#servicos.cardapio-cor .titulo-sec small::before{color:rgba(255,255,255,.55)}
-#servicos.cardapio-cor .titulo-sec h2{color:#fff}
-#servicos.cardapio-cor .cat{display:flex;align-items:center;gap:14px;color:var(--dest);font-size:1.7rem;margin:44px 0 18px}
-#servicos.cardapio-cor .cat:first-of-type{margin-top:0}
-#servicos.cardapio-cor .cat::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,color-mix(in srgb,var(--dest) 60%,transparent),transparent)}
-#servicos.cardapio-cor .grade-servicos{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
-#servicos.cardapio-cor .servico{position:relative;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:22px;padding:24px 24px 22px 76px;backdrop-filter:blur(6px);transition:transform .25s,background .25s,border-color .25s}
-#servicos.cardapio-cor .servico::before{content:"✦";position:absolute;left:22px;top:22px;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--dest);color:#7B2D8E;font-size:1.05rem;box-shadow:0 8px 20px -8px var(--dest)}
-#servicos.cardapio-cor .servico:hover{transform:translateY(-4px);background:rgba(255,255,255,.13);border-color:var(--dest)}
-#servicos.cardapio-cor .servico-topo h4{color:#fff;font-size:1.3rem;flex:initial}
-#servicos.cardapio-cor .servico-topo::after{content:"";flex:1;order:1;border-bottom:2px dotted rgba(255,255,255,.28);margin:0 4px;transform:translateY(-5px)}
-#servicos.cardapio-cor .preco{order:2;background:var(--dest);color:#7B2D8E;font-size:.85rem;padding:4px 12px;border-radius:99px;letter-spacing:.3px}
-#servicos.cardapio-cor .servico p{color:rgba(255,255,255,.75)}
-#servicos.cardapio-cor .cardapio-nota{margin-top:44px;display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between;padding:26px 30px;border-radius:24px;border:1.5px dashed color-mix(in srgb,var(--dest) 70%,transparent);background:rgba(0,0,0,.15)}
-#servicos.cardapio-cor .cardapio-nota p{font-size:1.08rem;max-width:560px;color:rgba(255,255,255,.9)}
-#servicos.cardapio-cor .cardapio-nota .btn{background:#25D366;color:#fff}
-@media (max-width:900px){#servicos.cardapio-cor .grade-servicos{grid-template-columns:1fr}}
-
 @media (prefers-reduced-motion:reduce){.anel,.marquee-trilho,.flutuante{animation:none}}
+
 @media (max-width:820px){
   nav.menu{display:none}
   .sobre,.contato{grid-template-columns:1fr}
@@ -223,49 +200,52 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <div class="previa">Esta é uma prévia criada para Açaí Sabor do Pará - Mocambinho. Gostou? Ative seu site agora.
         <a href="https://wa.me/5588996597264?text=Ol%C3%A1!%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20A%C3%A7a%C3%AD%20Sabor%20do%20Par%C3%A1%20-%20Mocambinho%20e%20quero%20ativar." target="_blank" rel="noopener">Quero ativar</a>
       </div>
+
 <header class="topo">
   <div class="wrap">
     <a class="marca" href="#inicio"><img src="img/logo.svg" alt="Açaí Sabor do Pará - Mocambinho" class="logo-img"><span>Açaí Sabor do Pará - Mocambinho</span></a>
     <nav class="menu">
-      <a href="#servicos">Nosso cardápio</a>
+      <a href="#servicos">Cardápio</a>
       <a href="#sobre">Sobre</a>
       <a href="#contato">Contato</a>
     </nav>
-    <a class="btn btn-sm" href="https://wa.me/5586994080447?text=Ol%C3%A1!%20Vi%20o%20site%20do%20A%C3%A7a%C3%AD%20Sabor%20do%20Par%C3%A1%20-%20Mocambinho%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.2-.3-.3-.5-.4Z"/></svg><span>WhatsApp</span></a>
+    <a class="btn btn-sm" href="https://wa.me/5586994080447?text=Ol%C3%A1!%20Vi%20o%20card%C3%A1pio%20da%20A%C3%A7a%C3%AD%20Sabor%20do%20Par%C3%A1%20-%20Mocambinho%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.2-.3-.3-.5-.4Z"/></svg><span>WhatsApp</span></a>
   </div>
 </header>
 
 <section class="hero-premium" id="inicio">
+  
   <div class="wrap hp-grade">
     <div class="hp-texto">
       <span class="hp-selo">Açaíteria · Mocambinho · Teresina</span>
       <h1>Açaí Sabor do Pará - Mocambinho</h1>
       <p>O sabor do Pará, servido no coração do Mocambinho.</p>
       <div class="acoes">
-        <a class="btn" href="https://wa.me/5586994080447?text=Ol%C3%A1!%20Vi%20o%20site%20do%20A%C3%A7a%C3%AD%20Sabor%20do%20Par%C3%A1%20-%20Mocambinho%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.2-.3-.3-.5-.4Z"/></svg> Pedir no WhatsApp</a>
-        <a class="btn btn-linha" href="#servicos">Ver nosso cardápio</a>
+        <a class="btn" href="https://wa.me/5586994080447?text=Ol%C3%A1!%20Vi%20o%20card%C3%A1pio%20da%20A%C3%A7a%C3%AD%20Sabor%20do%20Par%C3%A1%20-%20Mocambinho%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.2-.3-.3-.5-.4Z"/></svg> Pedir pelo WhatsApp</a>
+        <a class="btn btn-linha" href="#servicos">Ver cardápio</a>
       </div>
       <ul class="hp-info"><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Mocambinho · Teresina - PI</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Segunda a domingo · 15h30 às 22h30</span></li></ul>
     </div>
-    <div class="hp-monograma"><div class="anel a1"></div><div class="anel a2"></div><div class="anel a3"></div><img class="hp-logo" src="img/logo.svg" alt="Açaí Sabor do Pará - Mocambinho"></div>
+    <div class="hp-monograma"><div class="anel a1"></div><div class="anel a2"></div><div class="anel a3"></div><span>AS</span></div>
   </div>
 </section>
 <section class="hero" id="inicio" hidden>
+  
   <div class="wrap">
     <span class="selo">Mocambinho · Teresina - PI</span>
     <h1>Açaí Sabor do Pará - Mocambinho</h1>
     <p>O sabor do Pará, servido no coração do Mocambinho.</p>
     <div class="acoes">
-      <a class="btn" href="https://wa.me/5586994080447?text=Ol%C3%A1!%20Vi%20o%20site%20do%20A%C3%A7a%C3%AD%20Sabor%20do%20Par%C3%A1%20-%20Mocambinho%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.2-.3-.3-.5-.4Z"/></svg> Pedir no WhatsApp</a>
-      <a class="btn btn-sec" href="#servicos">Ver nosso cardápio</a>
+      <a class="btn" href="https://wa.me/5586994080447?text=Ol%C3%A1!%20Vi%20o%20card%C3%A1pio%20da%20A%C3%A7a%C3%AD%20Sabor%20do%20Par%C3%A1%20-%20Mocambinho%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.2-.3-.3-.5-.4Z"/></svg> Pedir pelo WhatsApp</a>
+      <a class="btn btn-sec" href="#servicos">Ver cardápio</a>
     </div>
   </div>
 </section>
 
 <div class="marquee" aria-hidden="true"><div class="marquee-trilho"><span>Tigela 300 ml</span><i>✦</i><span>Tigela 500 ml</span><i>✦</i><span>Tigela 700 ml</span><i>✦</i><span>Copo 300 ml</span><i>✦</i><span>Copo 500 ml</span><i>✦</i><span>Copo 700 ml</span><i>✦</i><span>Leite condensado</span><i>✦</i><span>Chocolate</span><i>✦</i><span>Morango</span><i>✦</i><span>Mel</span><i>✦</i><span>Granola</span><i>✦</i><span>Paçoca</span><i>✦</i><span>Leite em pó</span><i>✦</i><span>Banana</span><i>✦</i><span>Morango</span><i>✦</i><span>Confete</span><i>✦</i><span>Creme de Ninho</span><i>✦</i><span>Creme de avelã</span><i>✦</i><span>Tigela 300 ml</span><i>✦</i><span>Tigela 500 ml</span><i>✦</i><span>Tigela 700 ml</span><i>✦</i><span>Copo 300 ml</span><i>✦</i><span>Copo 500 ml</span><i>✦</i><span>Copo 700 ml</span><i>✦</i><span>Leite condensado</span><i>✦</i><span>Chocolate</span><i>✦</i><span>Morango</span><i>✦</i><span>Mel</span><i>✦</i><span>Granola</span><i>✦</i><span>Paçoca</span><i>✦</i><span>Leite em pó</span><i>✦</i><span>Banana</span><i>✦</i><span>Morango</span><i>✦</i><span>Confete</span><i>✦</i><span>Creme de Ninho</span><i>✦</i><span>Creme de avelã</span><i>✦</i><span>Tigela 300 ml</span><i>✦</i><span>Tigela 500 ml</span><i>✦</i><span>Tigela 700 ml</span><i>✦</i><span>Copo 300 ml</span><i>✦</i><span>Copo 500 ml</span><i>✦</i><span>Copo 700 ml</span><i>✦</i><span>Leite condensado</span><i>✦</i><span>Chocolate</span><i>✦</i><span>Morango</span><i>✦</i><span>Mel</span><i>✦</i><span>Granola</span><i>✦</i><span>Paçoca</span><i>✦</i><span>Leite em pó</span><i>✦</i><span>Banana</span><i>✦</i><span>Morango</span><i>✦</i><span>Confete</span><i>✦</i><span>Creme de Ninho</span><i>✦</i><span>Creme de avelã</span><i>✦</i><span>Tigela 300 ml</span><i>✦</i><span>Tigela 500 ml</span><i>✦</i><span>Tigela 700 ml</span><i>✦</i><span>Copo 300 ml</span><i>✦</i><span>Copo 500 ml</span><i>✦</i><span>Copo 700 ml</span><i>✦</i><span>Leite condensado</span><i>✦</i><span>Chocolate</span><i>✦</i><span>Morango</span><i>✦</i><span>Mel</span><i>✦</i><span>Granola</span><i>✦</i><span>Paçoca</span><i>✦</i><span>Leite em pó</span><i>✦</i><span>Banana</span><i>✦</i><span>Morango</span><i>✦</i><span>Confete</span><i>✦</i><span>Creme de Ninho</span><i>✦</i><span>Creme de avelã</span><i>✦</i></div></div>
-<section id="servicos" class="cardapio-cor">
+<section id="servicos">
   <div class="wrap">
-    <div class="titulo-sec"><small>Escolha o tamanho e monte do seu jeito</small><h2>Nosso cardápio</h2></div>
+    <div class="titulo-sec"><small>Escolha o tamanho e monte do seu jeito</small><h2>Cardápio</h2></div>
     
       <h3 class="cat">Açaí na tigela</h3>
       <div class="grade-servicos">
@@ -431,7 +411,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           
         </article>
       </div>
-    <div class="cardapio-nota"><p>Tamanhos, sabores e valores do dia: chame no WhatsApp e monte o seu açaí do jeito que você gosta.</p><a class="btn" href="https://wa.me/5586994080447?text=Ol%C3%A1!%20Vi%20o%20site%20do%20A%C3%A7a%C3%AD%20Sabor%20do%20Par%C3%A1%20-%20Mocambinho%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.2-.3-.3-.5-.4Z"/></svg> Pedir no WhatsApp</a></div>
   </div>
 </section>
 
@@ -439,7 +418,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="wrap">
     <div class="titulo-sec"><small>Por que escolher</small><h2>Açaí Sabor do Pará - Mocambinho</h2></div>
     <div class="grade-dif">
-      <div class="dif"><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Açaí cremoso</div><div class="dif"><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Monte do seu jeito</div><div class="dif"><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Peça pelo WhatsApp</div>
+      <div class="dif"><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Montado na hora</div><div class="dif"><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Vários acompanhamentos</div><div class="dif"><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Pedido fácil pelo WhatsApp</div><div class="dif"><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Entrega rápida</div>
     </div>
   </div>
 </section>
@@ -475,11 +454,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="cartao">
         <h3>Fale com a gente</h3>
         <div class="linha"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><div>Avenida Freitas Neto, Quadra A, 6, Mocambinho, Teresina - PI</div></div>
-        <div class="linha"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.2-.3-.3-.5-.4Z"/></svg><a href="https://wa.me/5586994080447?text=Ol%C3%A1!%20Vi%20o%20site%20do%20A%C3%A7a%C3%AD%20Sabor%20do%20Par%C3%A1%20-%20Mocambinho%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">(86) 99408-0447</a></div>
+        <div class="linha"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.2-.3-.3-.5-.4Z"/></svg><a href="https://wa.me/5586994080447?text=Ol%C3%A1!%20Vi%20o%20card%C3%A1pio%20da%20A%C3%A7a%C3%AD%20Sabor%20do%20Par%C3%A1%20-%20Mocambinho%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">(86) 99408-0447</a></div>
         
         
         
         <div class="linha"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><table class="horarios"><tr><td>Segunda a domingo</td><td>15h30 às 22h30</td></tr></table></div>
+        
         
       </div>
       <iframe class="mapa" title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Avenida%20Freitas%20Neto%2C%20Quadra%20A%2C%206%2C%20Mocambinho%2C%20Teresina%20-%20PI&output=embed"></iframe>
@@ -491,7 +471,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="wrap cta-final">
     <h2>Bateu a vontade de açaí? Estamos abertos todos os dias.</h2>
     <p>Chame no WhatsApp e seja atendido rapidinho.</p>
-    <a class="btn" href="https://wa.me/5586994080447?text=Ol%C3%A1!%20Vi%20o%20site%20do%20A%C3%A7a%C3%AD%20Sabor%20do%20Par%C3%A1%20-%20Mocambinho%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.2-.3-.3-.5-.4Z"/></svg> Pedir no WhatsApp</a>
+    <a class="btn" href="https://wa.me/5586994080447?text=Ol%C3%A1!%20Vi%20o%20card%C3%A1pio%20da%20A%C3%A7a%C3%AD%20Sabor%20do%20Par%C3%A1%20-%20Mocambinho%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.2-.3-.3-.5-.4Z"/></svg> Pedir pelo WhatsApp</a>
   </div>
 </section>
 
@@ -502,8 +482,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </footer>
 
-<a class="flutuante" href="https://wa.me/5586994080447?text=Ol%C3%A1!%20Vi%20o%20site%20do%20A%C3%A7a%C3%AD%20Sabor%20do%20Par%C3%A1%20-%20Mocambinho%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.2-.3-.3-.5-.4Z"/></svg></a>
-<a class="barra-mobile" href="https://wa.me/5586994080447?text=Ol%C3%A1!%20Vi%20o%20site%20do%20A%C3%A7a%C3%AD%20Sabor%20do%20Par%C3%A1%20-%20Mocambinho%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.2-.3-.3-.5-.4Z"/></svg> Pedir no WhatsApp</a>
+<a class="flutuante" href="https://wa.me/5586994080447?text=Ol%C3%A1!%20Vi%20o%20card%C3%A1pio%20da%20A%C3%A7a%C3%AD%20Sabor%20do%20Par%C3%A1%20-%20Mocambinho%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.2-.3-.3-.5-.4Z"/></svg></a>
+<a class="barra-mobile" href="https://wa.me/5586994080447?text=Ol%C3%A1!%20Vi%20o%20card%C3%A1pio%20da%20A%C3%A7a%C3%AD%20Sabor%20do%20Par%C3%A1%20-%20Mocambinho%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.2-.3-.3-.5-.4Z"/></svg> Pedir pelo WhatsApp</a>
 <div class="lightbox" id="lightbox" onclick="this.classList.remove('aberta')"><img alt=""></div>
 <script>
 (function(){
@@ -521,5 +501,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   window.addEventListener('scroll',function(){ topo.classList.toggle('rolou', window.scrollY > 30); },{passive:true});
 })();
 </script>
+
 </body>
 </html>
