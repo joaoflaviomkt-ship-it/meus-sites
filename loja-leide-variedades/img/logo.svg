@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E7C79B"/>
+      <stop offset=".5" stop-color="#C39361"/>
+      <stop offset="1" stop-color="#8E6238"/>
+    </linearGradient>
+    <path id="arcoTopo" d="M 46 120 A 74 74 0 0 1 194 120"/>
+    <path id="arcoBase" d="M 40 120 A 80 80 0 0 0 200 120"/>
+  </defs>
+  <circle cx="120" cy="120" r="116" fill="url(#ouro)"/>
+  <circle cx="120" cy="120" r="104" fill="#1C1418"/>
+  <circle cx="120" cy="120" r="98" fill="none" stroke="url(#ouro)" stroke-width="1.2"/>
+  <circle cx="120" cy="120" r="58" fill="none" stroke="url(#ouro)" stroke-width="1" stroke-dasharray="2 4"/>
+  <text font-family="Georgia, 'Times New Roman', serif" font-size="15" letter-spacing="5" fill="#E7C79B" text-anchor="middle">
+    <textPath href="#arcoTopo" startOffset="50%">LOJA LEIDE</textPath>
+  </text>
+  <text font-family="Georgia, 'Times New Roman', serif" font-size="13" letter-spacing="5" fill="#E7C79B" text-anchor="middle" dy="13">
+    <textPath href="#arcoBase" startOffset="50%">VARIEDADES</textPath>
+  </text>
+  <text x="120" y="146" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="84" fill="url(#ouro)" text-anchor="middle">L</text>
+  <path d="M 120 52 l 3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3 z" fill="#E7C79B" transform="translate(0 -6) scale(1)"/>
+  <circle cx="40" cy="120" r="3" fill="#E7C79B"/>
+  <circle cx="200" cy="120" r="3" fill="#E7C79B"/>
+</svg>
